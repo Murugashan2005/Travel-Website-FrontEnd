@@ -11,7 +11,7 @@ body {
 }
 
 header {
-    background: linear-gradient(rgba(0, 0, 0, .45), rgba(0, 0, 0, .45)), url("./images/sale-card.jpg") center/cover;
+    background: linear-gradient(rgba(0, 0, 0, .45), rgba(0, 0, 0, .45)), url("./Images/sale-card.jpg") center/cover;
     height: 90vh;
     color: #fff
 }
